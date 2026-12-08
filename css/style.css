@@ -152,7 +152,7 @@ p  { margin: 0 0 1em; }
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .hero-note {
-  display: flex; align-items: center; gap: 10px;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px;
   font-size: .88rem; color: var(--muted); margin: 0;
 }
 .hero-note strong { color: var(--ink); font-weight: 700; }
@@ -505,6 +505,7 @@ table.spec tr:last-child th, table.spec tr:last-child td { border-bottom: 0; }
   .nav-links a { padding: 12px 14px; }
   .nav .btn { display: none; }
   .stats-inner { grid-template-columns: repeat(2, 1fr); }
+  .stat b { font-size: 1.32rem; letter-spacing: -.03em; }
   .section { padding: 56px 0; }
   .adv-grid { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
